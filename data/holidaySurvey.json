@@ -1,0 +1,224 @@
+{
+    "questionnaireID": "QQ098",
+    "questionnaireTitle": "Holidays",
+    "keywords": [
+        "holidays",
+        "summer",
+        "sports"
+    ],
+    "questions": [
+    {
+        "qID" : "P00",
+        "qtext": "Ποιο είναι το mail σας;",
+        "required": "FALSE",
+        "type": "profile",
+        "options": [
+            {
+            "optID": "P00TXT",
+            "opttxt": "<open string>",
+            "nextqID": "P01"
+            }
+        ]
+    },
+    {
+        "qID" : "P01",
+        "qtext": "Ποια είναι η ηλικία σας;",
+        "required": "TRUE",
+        "type": "profile",
+        "options": [
+            {
+            "optID": "P01A1",
+            "opttxt": "<30",
+            "nextqID": "Q01"
+            },
+            {
+            "optID": "P01A2",
+            "opttxt": "30-50",
+            "nextqID": "Q01"
+            },
+            {
+            "optID": "P01A3",
+            "opttxt": ">50",
+            "nextqID": "Q01"
+            }
+         ]
+     },
+     {
+        "qID": "Q01",
+        "qtext": "Προτιμάτε να πηγαίνετε διακοπές μόνος ή με παρέα;",
+        "required": "TRUE",
+        "type": "question",
+        "options": [
+            {
+            "optID": "Q01A1",
+            "opttxt": "Μόνος",
+            "nextqID": "Q03"
+            },
+            {
+            "optID": "Q01A2",
+            "opttxt":"Με παρέα",
+            "nextqID": "Q02"
+            }
+        ]
+    },
+    {
+        "qID": "Q02",
+        "qtext":"Με πόσα άτομα ταξιδεύετε συνήθως;",
+        "required": "FALSE",
+        "type": "question",
+        "options": [
+        {
+        "optID": "Q02A1",
+        "opttxt":"2",
+        "nextqID": "Q03"
+        },
+        {
+        "optID": "Q02A2",
+        "opttxt":"3-5",
+        "nextqID": "Q03"
+        },
+        {
+        "optID": "Q02A3",
+        "opttxt":">5",
+        "nextqID": "Q03"
+        }
+        ]
+    },
+    {
+        "qID": "Q03",
+        "qtext":"Ποιος είναι ο προορισμός προτίμησής σας;",
+        "required": "TRUE",
+        "type": "question",
+        "options": [
+        {
+            "optID": "Q03A1",
+            "opttxt":"Βουνό",
+            "nextqID": "Q05"
+            },
+            {
+            "optID": "Q03A2",
+            "opttxt":"Θάλασσα ",
+            "nextqID": "Q06"
+            },
+            {
+            "optID": "Q03A3",
+            "opttxt":"Άλλο",
+            "nextqID": "Q04"
+            }
+        ]
+    },
+    {
+        "qID": "Q04", 
+        "qtext":"Παρακαλώ αναφέρετε τον προορισμό προτίμησής σας;",
+        "required": "TRUE",
+        "type": "question",
+        "options": [
+            {
+            "optID": "Q04A1",
+            "opttxt":"<open string>",
+            "nextqID": "Q08"
+            }
+        ]
+    },
+    {
+        "qID": "Q05",  
+        "qtext": "Σας αρέσει η ορειβασία;",
+        "required": "TRUE",
+        "type": "question",
+        "options": [
+            {
+            "optID": "Q05A1",
+            "opttxt": "Ναι",
+            "nextqID": "Q08"
+            },
+            {
+            "optID": "Q05A2",
+            "opttxt": "Οχι",
+            "nextqID": "Q08"
+            }
+        ]
+    },
+    {
+        "qID": "Q06", 
+        "qtext": "Σας αρέσουν τα θαλάσσια σπορ;",
+        "required": "TRUE",
+        "type": "question",
+        "options": [
+            {
+            "optID": "Q06A1",
+            "opttxt": "Ναι",
+            "nextqID": "Q07"
+            },
+            {
+            "optID": "Q06A2",
+            "opttxt": "Οχι",
+            "nextqID": "Q08"
+            }
+        ]
+    },
+    {
+        "qID": "Q07",
+        "qtext": "Ποιο από τα επόμενα σας αρέσει περισσότερο;",
+        "required": "TRUE",
+        "type": "question",
+        "options": [
+            {
+            "optID": "Q07A1",
+            "opttxt": "Κολύμπι",
+            "nextqID": "Q08"
+            },
+            {
+            "optID": "Q07A2",
+            "opttxt": "Canoe Kayak",
+            "nextqID": "Q08"
+            },
+            {
+            "optID": "Q07A3",
+            "opttxt": "Κατάδυση",
+            "nextqID": "Q08"
+            }
+        ]
+    },
+    {
+        "qID": "Q08", 
+        "qtext": "Έχετε κάποια εξοχική κατοικία;",
+        "required": "TRUE",
+        "type": "question",
+        "options": [
+            {
+            "optID": "Q08A1",
+            "opttxt": "Ναι",
+            "nextqID": "Q09"
+            },
+            {
+            "optID": "Q08A2",
+            "opttxt": "Οχι",
+            "nextqID": "-"
+            }
+        ]
+    },
+    {
+        "qID": "Q09", 
+        "qtext": "Κάθε πόσο την επισκέπτεστε;",
+        "required": "TRUE",
+        "type": "question",
+        "options": [
+            {
+            "optID": "Q09A1",
+            "opttxt": "Καθόλου",
+            "nextqID": "-"
+            },
+            {
+            "optID": "Q09A2",
+            "opttxt": "Σπάνια",
+            "nextqID": "-"
+            },
+            {
+            "optID": "Q09A3",
+            "opttxt": "Συχνά",
+            "nextqID": "-"
+            }
+        ]
+    }
+]
+}
